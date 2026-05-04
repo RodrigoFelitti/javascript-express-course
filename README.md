@@ -32,37 +32,3 @@ A study project built with Node.js and Express, covering core backend concepts s
 ├── frontend/           # Frontend source (bundled by Webpack)
 └── webpack.config.js
 ```
-
-## Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/)
-- [MongoDB](https://www.mongodb.com/try/download/community) running locally, or a [MongoDB Atlas](https://www.mongodb.com/atlas) connection string
-
-### Installation
-
-```bash
-npm install
-```
-
-### Environment Variables
-
-Create a `.env` file in the root with:
-
-```
-MONGO_URI=mongodb://localhost:27017/meucurso
-PORT=3000
-```
-
-### Running
-
-```bash
-# Start the server (with nodemon)
-npm start
-
-# Build frontend assets (Webpack watch mode)
-npm run dev
-```
-
-The server will be available at `http://localhost:3000`.
